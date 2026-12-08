@@ -33,3 +33,11 @@ A pesar de que el 22% de las compras son de un solo producto, se observan reglas
 - Poveda Sánchez Claudio David
 - Rojas Navarro Víctor Hugo
 - Solano Solís Kendall Josué
+
+## Dashboard (Streamlit)
+Presentación interactiva de todos los resultados (EDA, reglas, recomendador, estrategias, segmentos y evaluación):
+
+```
+pip install -r requirements.txt
+streamlit run app.py
+```
